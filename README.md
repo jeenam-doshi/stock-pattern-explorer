@@ -24,7 +24,7 @@ This project is built for research, learning, and exploratory data analysis only
 ## Setup & Usage
 
 ```bash
-git clone [https://github.com/YOUR_USERNAME/stock-pattern-explorer.git](https://github.com/YOUR_USERNAME/stock-pattern-explorer.git)
+git clone [https://github.com/jeenam_doshi/stock-pattern-explorer.git](https://github.com/jeenam_doshi/stock-pattern-explorer.git)
 cd stock-pattern-explorer
 
 python3 -m venv .venv
@@ -35,7 +35,8 @@ pip install -r requirements.txt
 python3 app.py
 
 # Or run a quick terminal scan
-python3 main.py RELIANCE.NS TCS.NS
+python3 main.py RELIANCE.NS TCS.NS 
+```
 
 ## Project Structure
 
