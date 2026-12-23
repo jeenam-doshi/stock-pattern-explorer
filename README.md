@@ -17,21 +17,9 @@ Built with a modular Python architecture, local SQLite caching, causal signal de
   - Out-of-sample accuracy, base rate, and ROC-AUC
 - **Self-Booting UI & CLI** — Run `python3 app.py` directly (auto-launches Streamlit in the browser) or use `main.py` for quick Rich terminal reports.
 
-## Project Structure
+## Disclaimer
 
-```text
-stock-pattern-explorer/
-├── app.py               # Self-booting Streamlit + Plotly dashboard
-├── main.py              # CLI runner for Rich terminal reports
-├── requirements.txt
-└── src/
-    ├── data_loader.py   # yfinance downloader with SQLite caching
-    ├── indicators.py    # Technical feature engineering
-    ├── detectors.py     # Causal boolean pattern logic
-    ├── backtest.py      # Deduplicated forward-return event studies
-    ├── predictor.py     # Pooled walk-forward directional classifier
-    ├── report.py        # Human-readable Rich terminal reporting
-    └── search.py        # Live Yahoo Finance ticker/company lookup
+This project is built for research, learning, and exploratory data analysis only. Directional probabilities and event-study statistics are derived strictly from historical technical features and are not financial advice.
 
 ## Setup & Usage
 
@@ -49,7 +37,18 @@ python3 app.py
 # Or run a quick terminal scan
 python3 main.py RELIANCE.NS TCS.NS
 
-## Disclaimer
+## Project Structure
 
-This project is built for research, learning, and exploratory data analysis only. Directional probabilities and event-study statistics are derived strictly from historical technical features and are not financial advice.
-
+```text
+stock-pattern-explorer/
+├── app.py               # Self-booting Streamlit + Plotly dashboard
+├── main.py              # CLI runner for Rich terminal reports
+├── requirements.txt
+└── src/
+    ├── data_loader.py   # yfinance downloader with SQLite caching
+    ├── indicators.py    # Technical feature engineering
+    ├── detectors.py     # Causal boolean pattern logic
+    ├── backtest.py      # Deduplicated forward-return event studies
+    ├── predictor.py     # Pooled walk-forward directional classifier
+    ├── report.py        # Human-readable Rich terminal reporting
+    └── search.py        # Live Yahoo Finance ticker/company lookup
